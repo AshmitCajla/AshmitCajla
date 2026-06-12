@@ -1,3 +1,4 @@
+
 <h1 align="center">
   Hi, I'm Ashmit Cajla!
   <a href="https://github.com/ashmitcajla" target="_self">
@@ -16,7 +17,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Frontend+Developer+%7C+Data+Science+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=AI+Researcher+%7C+Data+Scientist;SIH+Winner+%7C+Full-Stack+Dev" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,17 +25,26 @@
 
 💻 **About Me**
 
-- 🎓 Pursuing B.Sc. in Data Science at IIT Madras & B.E. in Electronics and Computer Engineering from Thapar Institute.
-- 💡 Frontend Developer, Data Scientist, and Generative AI Explorer.
-- 🌱 Exploring Deep Learning, Full-Stack Development, and AI product development.
-- 📬 Reach me at: **cajlausa@gmail.com**
+- 🎓 Pursuing a B.Tech. in Electronics and Computer Engineering at Thapar Institute and a B.S. in Data Science at IIT Madras.
+- 💼 Experienced as a Data Scientist for Tel Aviv University, a UAV Engineer for the Indian Army, and a Generative AI Researcher at Samsung PRISM'24.
+- 🏆 Two-time Smart India Hackathon Winner (SIH'24 & SIH'25).
+- 📝 Published researcher (Springer, 2025) and hold a design patent for an AI-based anti-drone system.
+- 📬 Reach me at: **work.ashmitcajla@gmail.com**
+
+---
+
+🏆 **GitHub Stats & Active Streak**
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashmitcajla&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 🤝 **Connect with Me**
 
 <p align="center">
-  <a href="mailto:cajlausa@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="mailto:work.ashmitcajla@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://www.linkedin.com/in/ashmitcajla/"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/ashmitcajla"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.kaggle.com/ashmitcajla"><img src="https://img.shields.io/badge/Kaggle-%230A66C2.svg?style=plastic&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
@@ -45,20 +55,17 @@
 🛠️ **Languages & Tools**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="Framer" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Illustrator" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-Learn" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="NodeJS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
 </p>
 
 ---
 
 ✨ **Fun Fact:** I enjoy turning coffee ☕ into impactful code and building products that live on the edge of creativity and tech.
-
----
