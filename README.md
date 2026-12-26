@@ -7,6 +7,10 @@
 </h1>
 
 <p align="center">
+  <b><a href="https://ashmitcajla.tech">ashmitcajla.tech</a></b>: my portfolio, a 3D mountain you climb as a chess knight
+</p>
+
+<p align="center">
   <a href="https://github.com/ashmitcajla">
     <img src="https://komarev.com/ghpvc/?username=ashmitcajla&label=Profile%20views&color=0e75b6&style=flat" alt="ashmitcajla" />
   </a>
